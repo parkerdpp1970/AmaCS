@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nutrition Case Study - Ama Mensah</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #27ae60;
+            --secondary-color: #34495e;
+            --bg-light: #ecf0f1;
+            --text-dark: #2c3e50;
+            --border-color: #bdc3c7;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+            padding-bottom: 50px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 30px 0;
+            text-align: center;
+            margin-bottom: 30px;
+            border-radius: 10px;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+        }
+
+        .profile-section {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+            display: grid;
+            grid-template-columns: 200px 1fr;
+            gap: 30px;
+            align-items: start;
+        }
+
+        .profile-image {
+            width: 200px;
+            height: 200px;
+            border-radius: 10px;
+            object-fit: cover;
+            border: 4px solid var(--accent-color);
+            background-color: #ddd;
+        }
+
+        .profile-details h2 {
+            color: var(--primary-color);
+            margin-bottom: 15px;
+            font-size: 1.8em;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .info-item {
+            background: var(--bg-light);
+            padding: 12px;
+            border-radius: 5px;
+            border-left: 4px solid var(--accent-color);
+        }
+
+        .info-item strong {
+            color: var(--primary-color);
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .section {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+
+        .section h2 {
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid var(--accent-color);
+            font-size: 1.8em;
+        }
+
+        .section h3 {
+            color: var(--secondary-color);
+            margin-top: 25px;
+            margin-bottom: 10px;
+        }
+
+        .section ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+
+        .section li {
+            margin-bottom: 8px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            margin-bottom: 30px;
+        }
+
+        table thead {
+            background: var(--primary-color);
+            color: white;
+        }
+
+        table th {
+            padding: 12px;
+            text-align: left;
+            font-weight: 600;
+        }
+
+        table td {
+            padding: 12px;
+            border-bottom: 1px solid var(--border-color);
+            vertical-align: top;
+        }
+
+        .day-header {
+            background-color: #d1dce5;
+            font-weight: bold;
+            font-size: 1.2em;
+            color: var(--primary-color);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-left: 4px solid var(--accent-color);
+        }
+
+        table tbody tr:hover {
+            background: var(--bg-light);
+        }
+
+        table tbody tr:nth-child(even) {
+            background: #fdfdfd;
+        }
+
+        .highlight {
+            background: #fff3cd;
+            padding: 15px;
+            border-left: 4px solid #ffc107;
+            border-radius: 5px;
+            margin: 15px 0;
+        }
+
+        @media (max-width: 768px) {
+            .profile-section {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .profile-image {
+                margin: 0 auto;
+            }
+
+            header h1 {
+                font-size: 1.8em;
+            }
+
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Nutrition Case Study</h1>
+        </header>
+
+        <div class="profile-section">
+            <img src="https://res.cloudinary.com/dlshlye2v/image/upload/v1766468728/Ama_amprht.jpg" alt="Ama Mensah Profile" class="profile-image">
+            <div class="profile-details">
+                <h2>Ama Mensah</h2>
+                <div class="info-grid">
+                    <div class="info-item">
+                        <strong>Age:</strong>
+                        <span>35 years old</span>
+                    </div>
+                    <div class="info-item">
+                        <strong>Occupation:</strong>
+                        <span>Elementary School Teacher</span>
+                    </div>
+                    <div class="info-item">
+                        <strong>Location:</strong>
+                        <span>Accra, Ghana</span>
+                    </div>
+                    <div class="info-item">
+                        <strong>Origin:</strong>
+                        <span>Kumasi, Ghana</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Background</h2>
+            <p>Meet Ama Mensah, a lively single woman from Kumasi, Ghana. Ama is a 35-year-old elementary school teacher, raising her two lively children, Nana (10) and Kofi (7), on her own. She prepares traditional Ghanaian cuisine with a passion for cooking; she especially enjoys cooking for her family and children and hates seeing good food go to waste, often sharing her culinary talents with others.</p>
+            <p style="margin-top: 15px;">Since moving to Accra for her job, Ama has lived a more sedentary lifestyle due to the busy city life. She spends much of her day grading papers, attending parent-teacher meetings, and managing her household, leaving little time to focus on herself. Lately, she has started to feel the effects of her weight on her overall health and energy levels, which has started to worry her. She frequently feels low on energy and has noticed that she becomes slightly out of breath when climbing stairs, which has motivated her desire to get fit and regain her vitality.</p>
+            <p style="margin-top: 15px;">Ama is acutely aware that her inactivity is leading to her increasing weight, and she has begun to struggle with how she feels in her clothes, which she knows is further impacting her current level of fitness. These realisations have pushed her to take action.</p>
+            <p style="margin-top: 15px;">Ama joined her local gym three months ago but has struggled to establish a consistent routine. Admitting to having never been very sporty, her busy schedule has previously limited her gym attendance to once or twice weekly. However, she is now committed to increasing this to three sessions per week, ensuring she still finds time for her favourite Zumba class on Thursday evenings. The gym is new to her, so she lacks experience and confidence with free weights and wants to build her confidence in that training area.</p>
+        </div>
+
+        <div class="section">
+            <h2>Dietary Habits & Lifestyle</h2>
+            
+            <h3>Current Eating Patterns:</h3>
+            <ul>
+                <li>Passionate about preparing and sharing traditional dishes like Jollof, Banku, and Okra stew.</li>
+                <li>Breakfast often consists of Koko (millet porridge) or oats.</li>
+                <li>Lunch and Dinner usually feature substantial staples such as Fufu, Waakye, or Tuo Zaafi.</li>
+                <li>Has noticed an increase in snacking on cookies, crisps, and sugary drinks due to a busy schedule.</li>
+                <li>Dislikes food waste and often finishes portions to ensure nothing is thrown away.</li>
+            </ul>
+
+            <h3>Lifestyle Factors:</h3>
+            <ul>
+                <li>Sedentary professional role (teacher) with long hours of paperwork and meetings.</li>
+                <li>Committing to three gym sessions per week.</li>
+                <li>Attends Zumba every Thursday evening.</li>
+            </ul>
+
+            <h3>Challenges:</h3>
+            <ul>
+                <li>Finding time for self-care while balancing single parenthood and full-time teaching.</li>
+                <li>Lack of confidence and experience with free weights.</li>
+                <li>Establishing a consistent fitness routine (currently aiming for 3x weekly).</li>
+                <li>Worrying about energy levels and declining physical health (e.g., breathlessness on stairs).</li>
+                <li>Low self-esteem regarding body image and fit of clothing.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Health & Wellness</h2>
+            
+            <div class="info-grid">
+                <div class="info-item">
+                    <strong>Height:</strong>
+                    <span>170 cm</span>
+                </div>
+                <div class="info-item">
+                    <strong>Current Weight:</strong>
+                    <span>80 kg</span>
+                </div>
+                <div class="info-item">
+                    <strong>Physical Activity:</strong>
+                    <span>Gym 3x/week (inc. Thursday Zumba)</span>
+                </div>
+                <div class="info-item">
+                    <strong>Stress Level:</strong>
+                    <span>Moderate</span>
+                </div>
+                <div class="info-item">
+                    <strong>Starting Goal:</strong>
+                    <span>Weight Loss (15 kg target)</span>
+                </div>
+            </div>
+
+            <div class="highlight">
+                <strong>Main Goal:</strong> Ama wants to lose 15 kg to feel better about herself and serve as a positive role model for her children and students. She also aims to build her confidence using free weights.
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>3-Day Food Diary</h2>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th style="width: 15%;">Time</th>
+                        <th style="width: 60%;">Food/Drink</th>
+                        <th style="width: 25%;">Portion Size</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Day 1 -->
+                    <tr class="day-header"><td colspan="3">Day 1</td></tr>
+                    <tr>
+                        <td>6:45 am</td>
+                        <td>Koko (millet porridge)<br>Koose (fried bean cakes)<br>Black coffee</td>
+                        <td>Approx. 2 cups (480ml)<br>2 pieces<br>1 cup (200ml)</td>
+                    </tr>
+                    <tr>
+                        <td>10:45 am</td>
+                        <td>Fresh pineapple slices<br>Chocolate cookies<br>Coke</td>
+                        <td>1 cup (150g)<br>30g<br>330ml</td>
+                    </tr>
+                    <tr>
+                        <td>12:30 pm</td>
+                        <td>Banku (corn flour dough)<br>Okra stew (with palm oil)<br>Grilled Tilapia<br>Water</td>
+                        <td>Approx. 1 cup (250g)<br>Around 1 cup (240ml)<br>140g<br>230ml</td>
+                    </tr>
+                    <tr>
+                        <td>3:45 pm</td>
+                        <td>Roasted plantain<br>Groundnuts (peanuts)<br>Small bag of crisps<br>Unsweetened hibiscus tea (Sobolo)</td>
+                        <td>1 medium<br>Handful (30g)<br>30g<br>230ml</td>
+                    </tr>
+                    <tr>
+                        <td>7:15 pm</td>
+                        <td>Vegetable soup (with meat stock)<br>Fufu (pounded yam)<br>Unsweetened hibiscus tea</td>
+                        <td>Approx. 2 cups (480ml)<br>2 small pieces (total 1 cup/200g)<br>230ml</td>
+                    </tr>
+                    <tr>
+                        <td>9:00 pm</td>
+                        <td>Small chocolate bar</td>
+                        <td>50g</td>
+                    </tr>
+
+                    <!-- Day 2 -->
+                    <tr class="day-header"><td colspan="3">Day 2</td></tr>
+                    <tr>
+                        <td>7:00 am</td>
+                        <td>Porridge oats (cooked)<br>Full-fat milk<br>Sliced banana<br>Hint of honey<br>Fresh orange juice<br>Black coffee</td>
+                        <td>1 cup (240ml)<br>200ml<br>1 medium<br>1 tsp<br>240ml<br>240ml</td>
+                    </tr>
+                    <tr>
+                        <td>10:45 am</td>
+                        <td>Mango<br>Small bag of crisps</td>
+                        <td>1 medium (200g)<br>1 ounce (28g)</td>
+                    </tr>
+                    <tr>
+                        <td>12:30 pm</td>
+                        <td>Jollof rice<br>Grilled chicken<br>Steamed vegetables<br>Unsweetened hibiscus tea</td>
+                        <td>Approx. 1.5 cups (360ml)<br>140g<br>1 cup (240ml)<br>240ml</td>
+                    </tr>
+                    <tr>
+                        <td>4:15 pm</td>
+                        <td>Bofrot (fried yeasted dough)<br>Packet of sugar-coated peanuts<br>Cup of water</td>
+                        <td>2 pieces (85g each)<br>28g<br>240ml</td>
+                    </tr>
+                    <tr>
+                        <td>7:15 pm</td>
+                        <td>Grilled tilapia<br>Tomato and cucumber salad<br>Sweetened iced tea</td>
+                        <td>140g<br>1.5 cups (360ml)<br>240ml</td>
+                    </tr>
+
+                    <!-- Day 3 -->
+                    <tr class="day-header"><td colspan="3">Day 3</td></tr>
+                    <tr>
+                        <td>7:15 am</td>
+                        <td>Whole wheat bread<br>Avocado spread<br>Boiled eggs<br>Black coffee<br>Glass of water</td>
+                        <td>Approx. 80g<br>2 tbsp (30g)<br>2 medium<br>240ml<br>230ml</td>
+                    </tr>
+                    <tr>
+                        <td>10:30 am</td>
+                        <td>Red grapes<br>Salted cashews<br>Can of Sprite</td>
+                        <td>1 cup (150g)<br>30g<br>330ml</td>
+                    </tr>
+                    <tr>
+                        <td>12:45 pm</td>
+                        <td>Waakye (rice and beans)<br>Grilled mackerel<br>Tomato and onion sauce<br>Bottle of water</td>
+                        <td>Approx. 1.5 cups (360g)<br>120g<br>3/4 cup (180ml)<br>500ml</td>
+                    </tr>
+                    <tr>
+                        <td>3:30 pm</td>
+                        <td>Kelewele (spiced fried plantains)<br>Small cup Greek yogurt<br>Unsweetened hibiscus tea</td>
+                        <td>1 medium<br>150g<br>240ml</td>
+                    </tr>
+                    <tr>
+                        <td>7:30 pm</td>
+                        <td>Tuo zaafi (millet dough)<br>Ayoyo soup with beef<br>Steamed garden eggs<br>Glass of water</td>
+                        <td>Approx. 1 cup (240g)<br>1.5 cups (360ml)<br>1/2 cup (100g)<br>230ml</td>
+                    </tr>
+                    <tr>
+                        <td>9:15 pm</td>
+                        <td>Small coconut candy<br>Cup of warm milk</td>
+                        <td>40g<br>240ml</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>
